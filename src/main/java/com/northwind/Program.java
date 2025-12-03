@@ -1,5 +1,6 @@
 package com.northwind;
 
+import com.northwind.data.CustomerDAO;
 import org.apache.commons.dbcp2.BasicDataSource;
 
 import javax.sql.DataSource;
@@ -14,6 +15,9 @@ public class Program {
         dataSource.setUrl(url);
         dataSource.setUrl(username);
         dataSource.setPassword(password);
+
+
+        CustomerDAO customerDAO = new CustomerDAO(dataSource);
 
 
           System.out.println(username);
